@@ -7,6 +7,8 @@ A six-month, hands-on path through **machine learning, modern AI, large language
 - **evaluate** AI systems with rigour, not vibes,
 - **ship AI at scale**, and manage its risks: bias, privacy, hallucinations, security and cost.
 
+**Live tracker:** [learning-ai-weld.vercel.app](https://learning-ai-weld.vercel.app): progress, learnings, project artefacts and every reading in one place (source in [web/](web/)).
+
 I don't write code. I learn to **read** it ("what is what, and what does it do"), direct it, and judge it. My AI coach writes the code with me; I own the problem, the evaluation and the decisions.
 
 ## The path
@@ -45,4 +47,5 @@ coach/       how the weekly coaching, code-reading and teach-back sessions work
 templates/   problem brief, AI PRD, evaluation plan, risk register, model card, case study
 progress/    tracker and weekly learning journal
 glossary.md  the vocabulary to speak fluently with experts, built up as I learn
+web/         the tracker web app (Next.js on Vercel, Neon database, Vercel Blob for files)
 ```
